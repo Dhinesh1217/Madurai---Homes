@@ -1,0 +1,9 @@
+{
+  "name": "madurai-homes",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend run dev -- --host 127.0.0.1 --bypass-lock",
+    "build": "npm --prefix frontend run build",
+    "backend": "py -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000"
+  }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madurai Homes - Real Estate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Madurai<span>Homes</span></h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#properties">Properties</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Find Your Dream Home in Madurai</h1>
+  <p>Flats, Villas and Plots at the best price</p>
+  <div class="search">
+    <input id="searchInput" placeholder="Search area... Eg: K.K. Nagar">
+    <select id="typeFilter">
+      <option value="all">All Types</option>
+      <option>Flat</option>
+      <option>Villa</option>
+      <option>Plot</option>
+    </select>
+    <button onclick="filterProperties()">Search</button>
+  </div>
+</section>
+
+<section id="properties">
+  <h2 class="title">Featured Properties in Madurai</h2>
+  <div id="propertyList" class="grid"></div>
+  <p id="noResult"></p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Book a Free Site Visit</h2>
+  <input id="name" placeholder="Your Name">
+  <input id="phone" placeholder="Phone Number">
+  <button onclick="sendWhatsApp()">Enquire on WhatsApp</button>
+</section>
+
+<footer>© 2026 Madurai Homes | Sample Portfolio Project</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
